@@ -1,0 +1,15 @@
+@font-face {
+    font-family: "s" ;
+    src: url(fonts/Quicksand-Bold.ttf);
+    font-weight: 700;
+}
+@font-face {
+    font-family: "s" ;
+    src: url(fonts/Quicksand-Medium.ttf);
+    font-weight: 500;
+}
+@font-face {
+    font-family: "s" ;
+    src: url(fonts/Quicksand-SemiBold.ttf);
+    font-weight: 600;
+}
